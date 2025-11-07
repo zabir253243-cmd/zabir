@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support - BuyHut</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-image: linear-gradient(120deg, #f4f4f4, #dff8ff);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+    .support-container {
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+    }
+    h1 {
+      font-size: 34px;
+      background: linear-gradient(45deg, #007bff, #00e676, #ff0059);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 15px;
+    }
+    p {
+      color: #333;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+    input, textarea {
+      width: 90%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 2px solid #007bff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #00e676;
+      box-shadow: 0 0 8px rgba(0,230,118,0.5);
+    }
+    button {
+      width: 50%;
+      background-image: linear-gradient(45deg, #00e676, #007bff, #ff0059);
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="support-container">
+    <h1>Need Help? Contact Us!</h1>
+    <p>We’re here to help you with any issue related to your orders, payments, or products.<br>
+       Fill out the form below and our support team will get back to you soon.</p>
+
+    <form action="#">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Describe your issue..." required></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+
+    <p style="margin-top:20px; color:#555;">Or reach us directly at <strong>support@buyhut.com</strong></p>
+  </div>
+</body>
+</html>
